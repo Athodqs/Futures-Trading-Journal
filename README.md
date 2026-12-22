@@ -1,2 +1,2 @@
-# Futures-Trading-Journal
-Trading journal for futures traders
+# FTJ
+Futures-Trading-Journal
